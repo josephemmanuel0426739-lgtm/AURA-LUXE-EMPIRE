@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURA LUXE EMPIRE</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf8f4;color:#211b18}
+header{background:#17120f;color:white;text-align:center;padding:25px 12px}
+header h1{font-family:Georgia,serif;letter-spacing:3px;font-size:27px}
+header p{color:#d8b77b;margin-top:9px;letter-spacing:2px;font-size:11px}
+nav{background:#211b18;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:13px}
+.hero{background:linear-gradient(120deg,#211b18,#70543c);color:white;text-align:center;padding:65px 15px}
+.hero h2{font-family:Georgia,serif;font-size:35px;margin-bottom:14px}
+.hero p{color:#ead9c2;line-height:1.7}
+.gold{color:#d8b77b}
+.section{padding:35px 16px;text-align:center}
+.section h2{font-family:Georgia,serif;font-size:27px;margin-bottom:10px}
+.section p{color:#777;font-size:14px;margin-bottom:25px}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:950px;margin:auto}
+.product{background:white;border:1px solid #eee;overflow:hidden}
+.product img{width:100%;height:170px;object-fit:cover}
+.product h3{font-family:Georgia,serif;font-size:16px;margin:12px 5px}
+.product button{background:#211b18;color:#e5c58d;border:0;padding:11px 8px;width:90%;margin:5px 0 14px;cursor:pointer}
+.about{background:#eee7dd;padding:40px 20px;text-align:center;line-height:1.8}
+.contact{padding:40px 15px;text-align:center}
+.contact a{display:inline-block;background:#247b49;color:white;padding:14px 25px;text-decoration:none;margin-top:15px}
+footer{background:#17120f;color:#d8b77b;text-align:center;padding:22px;font-size:12px}
+@media(min-width:650px){
+.products{grid-template-columns:repeat(3,1fr)}
+.product img{height:240px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>AURA LUXE EMPIRE</h1>
+<p>TIMELESS BEAUTY • LUXURY • ELEGANCE</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#collection">Collection</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Discover Your <span class="gold">Elegance</span></h2>
+<p>Beautiful jewellery that makes every moment special.</p>
+<p>Explore our exclusive collection today.</p>
+</section>
+
+<section class="section" id="collection">
+<h2>Our Collection</h2>
+<p>Tap any jewellery you love to contact the seller.</p>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500" alt="Elegant necklace">
+<h3>Luxury Necklace</h3>
+<button onclick="contact('Luxury Necklace')">Contact Seller</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=500" alt="Gold earrings">
+<h3>Beautiful Earrings</h3>
+<button onclick="contact('Beautiful Earrings')">Contact Seller</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500" alt="Luxury ring">
+<h3>Luxury Rings</h3>
+<button onclick="contact('Luxury Rings')">Contact Seller</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500" alt="Bracelet">
+<h3>Elegant Bracelet</h3>
+<button onclick="contact('Elegant Bracelet')">Contact Seller</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500" alt="Jewellery">
+<h3>Classic Jewellery</h3>
+<button onclick="contact('Classic Jewellery')">Contact Seller</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500" alt="Gold ring">
+<h3>Premium Collection</h3>
+<button onclick="contact('Premium Collection')">Contact Seller</button>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>About Aura Luxe Empire</h2>
+<p>Welcome to Aura Luxe Empire, where beauty meets elegance. Discover jewellery that adds a special touch to every occasion.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>Interested in our jewellery?</h2>
+<p>Contact our seller directly on WhatsApp.</p>
+<a href="https://wa.me/2347010143299">Chat with Seller</a>
+</section>
+
+<footer>
+<p>© 2026 AURA LUXE EMPIRE</p>
+<p>Elegance in Every Detail.</p>
+</footer>
+
+<script>
+function contact(item){
+const message="Hello, I am interested in the "+item+". Please tell me more about it.";
+window.open("https://wa.me/2347010143299?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+
+</body>
+</html>
